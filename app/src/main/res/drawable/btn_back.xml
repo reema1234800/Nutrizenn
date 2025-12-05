@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- لون أبيض نقي -->
+    <solid android:color="@android:color/white"/>
+
+    <!-- حد خفيف جداً -->
+    <stroke
+        android:width="1dp"
+        android:color="#BEBEBE"/>
+
+    <!-- شكل بيضاوي -->
+    <corners android:radius="25dp"/>
+</shape>

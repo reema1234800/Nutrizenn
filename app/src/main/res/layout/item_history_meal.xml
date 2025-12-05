@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="95dp"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="8dp"
+    app:cardElevation="0dp"
+    app:cardUseCompatPadding="false"
+    app:cardCornerRadius="18dp"
+    android:clipToPadding="false"
+    android:clipChildren="false"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/item_border">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="5dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/mealImage"
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:scaleType="centerCrop"
+                android:background="#E3E3E3"
+                android:layout_marginEnd="12dp"
+                app:shapeAppearanceOverlay="@style/CircleImage" />
+
+            <TextView
+                android:id="@+id/mealName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:maxLines="1"
+                android:gravity="start|end"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnRateMeal"
+                android:layout_width="70dp"
+                android:layout_height="45dp"
+                android:backgroundTint="@color/black"
+                android:text="تقييم"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:cornerRadius="20dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnDeleteMeal"
+            android:layout_width="20dp"
+            android:layout_height="32dp"
+            android:layout_gravity="top|left"
+            android:layout_marginTop="-3dp"
+            android:layout_marginLeft="3dp"
+            android:backgroundTint="#D32F2F"
+            android:text="✕"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:padding="0dp"
+            app:cornerRadius="16dp"/>
+
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>

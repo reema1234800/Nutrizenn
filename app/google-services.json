@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "194299705001",
+    "project_id": "nutrizen-d6fbf",
+    "storage_bucket": "nutrizen-d6fbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194299705001:android:352f4ed3f2adb48e7b5bb8",
+        "android_client_info": {
+          "package_name": "com.example.nutrizen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKePz5sMBdwdoCn9NRxDksIdIOCkmFY2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

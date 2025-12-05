@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- خلفية سوداء -->
+    <solid android:color="@android:color/black" />
+    <!-- حواف مستديرة أكثر -->
+    <corners android:radius="8dp" />
+</shape>

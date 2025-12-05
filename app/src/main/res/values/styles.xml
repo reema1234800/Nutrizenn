@@ -1,0 +1,17 @@
+<resources>
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+
+        <item name="android:elevation">4dp</item>
+        <item name="android:translationZ">2dp</item>
+
+        <item name="android:outlineSpotShadowColor">#33000000</item>
+    </style>
+
+    <style name="CircleShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

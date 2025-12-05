@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".NutrizenApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:layoutDirection="rtl"
+        android:theme="@style/Theme.Nutrizen"
+        tools:ignore="MissingLeanbackLauncher">
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <meta-data
+            android:name="firebase_database_url"
+            android:value="https://nutrizen-76d09.firebaseio.com" />
+
+        <meta-data
+            android:name="com.google.android.gms.car.APPLICATION"
+            android:value="false" />
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Nutrizen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.WelcomeActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Nutrizen">
+        </activity>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.ForgotPasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.RecipeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.HistoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.RateMealActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.FavoritesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <activity
+            android:name=".activities.AiActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Nutrizen" />
+
+        <receiver
+            android:name=".broadcast.AlHakmaReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".services.AlHakmaService"
+            android:enabled="true"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

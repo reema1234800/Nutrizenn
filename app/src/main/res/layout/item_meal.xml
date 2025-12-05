@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="95dp"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="8dp"
+    app:cardElevation="0dp"
+    app:cardUseCompatPadding="false"
+    app:cardCornerRadius="18dp"
+    android:clipToPadding="false"
+    android:clipChildren="false"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <!-- هنا الخلفية بقت على FrameLayout بدل CardView -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/item_border">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layoutDirection="rtl"
+            android:gravity="center_vertical"
+            android:padding="5dp">
+
+            <!-- صورة الوجبة دائرية -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/mealImage"
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:scaleType="centerCrop"
+                android:background="#E3E3E3"
+                android:layout_marginEnd="12dp"
+                app:shapeAppearanceOverlay="@style/CircleImage" />
+
+            <!-- اسم الوجبة -->
+            <TextView
+                android:id="@+id/mealName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:maxLines="1"
+                android:gravity="center_vertical|end"
+                android:layout_marginEnd="12dp" />
+
+            <!-- سهم الرجوع -->
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_arrow_back_black"
+                android:tint="@color/black"
+                android:layout_marginEnd="4dp" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nutrizen</string>
+    <string name="meals">الوجبات</string>
+    <string name="all">الكل</string>
+    <string name="breakfast">فطور</string>
+    <string name="lunch">غداء</string>
+    <string name="dinner">عشاء</string>
+    <string name="snack">سناك</string>
+    <string name="meal_breakfast_value">فطور</string>
+    <string name="meal_lunch_value">غداء</string>
+    <string name="meal_dinner_value">عشاء</string>
+    <string name="meal_snack_value">سناك</string>
+    <string name="your_points">نقاطك</string>
+    <string name="meal_type">نوع الوجبة:</string>
+    <string name="home">الرئيسية</string>
+    <string name="AI">تحليل</string>
+    <string name="add">إضافة</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="coming_soon">قريباً</string>
+
+    <string name="join_us">انضم إلينا</string>
+    <string name="name">الاسم</string>
+    <string name="email">البريد الالكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="select_health_condition">اختر الحالة الصحية</string>
+    <string name="notifications_permission">أرغب بتلقي إشعارات تحتوي نصائح مفيدة وتذكيرات لشرب الماء</string>
+    <string name="continue_btn">متابعة</string>
+    <string name="back_btn">رجوع</string>
+
+    <string name="gerd">GERD - الارتجاع المريئي</string>
+    <string name="gastritis">Gastritis - التهاب المعدة</string>
+    <string name="ibs">IBS - القولون العصبي</string>
+    <string name="ulcerative_colitis">Ulcerative Colitis - التهاب القولون التقرحي</string>
+    <string name="crohns_disease">Crohn\'s Disease - مرض كرون</string>
+    <string name="celiac_disease">Celiac Disease - حساسية الغلوتين</string>
+    <string name="lactose_intolerance">Lactose Intolerance - عدم تحمّل اللاكتوز</string>
+    <string name="pancreatitis">Pancreatitis - التهاب البنكرياس</string>
+
+    <string name="welcome_back">اهلا بعودتك!</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+
+    <string name="reset_password">استعادة كلمة المرور</string>
+    <string name="forgot_password_description">يرجى إدخال بريدك الالكتروني لنرسل لك رابطا لإعادة تعيين كلمة المرور.</string>
+    <string name="send_reset_link">إرسال</string>
+</resources>

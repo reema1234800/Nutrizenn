@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- خلفية شفافة -->
+    <solid android:color="@android:color/transparent" />
+    <!-- بوردر أسود -->
+    <stroke
+        android:width="2dp"
+        android:color="#000000" />
+    <!-- حواف بيضاوية -->
+    <corners android:radius="25dp" />
+</shape>
